@@ -1,0 +1,610 @@
+{
+  "sections": [
+    {
+      "id": "basic",
+      "name": "基础篇",
+      "subjects": [
+        {
+          "id": "basic-math",
+          "name": "高等数学",
+          "chapters": [
+            {
+              "id": "basic-math-1",
+              "number": 1,
+              "name": "函数极限与连续",
+              "startPage": 14,
+              "endPage": 19,
+              "questions": []
+            },
+            {
+              "id": "basic-math-2",
+              "number": 2,
+              "name": "数列极限",
+              "startPage": 20,
+              "endPage": 22,
+              "questions": []
+            },
+            {
+              "id": "basic-math-3",
+              "number": 3,
+              "name": "一元函数微分学的概念",
+              "startPage": 23,
+              "endPage": 27,
+              "questions": []
+            },
+            {
+              "id": "basic-math-4",
+              "number": 4,
+              "name": "一元函数微分学的计算",
+              "startPage": 28,
+              "endPage": 32,
+              "questions": []
+            },
+            {
+              "id": "basic-math-5",
+              "number": 5,
+              "name": "一元函数微分学的应用(一) — 几何应用",
+              "startPage": 33,
+              "endPage": 40,
+              "questions": []
+            },
+            {
+              "id": "basic-math-6",
+              "number": 6,
+              "name": "一元函数微分学的应用(二) — 中值定理·微分等式与微分不等式",
+              "startPage": 41,
+              "endPage": 47,
+              "questions": []
+            },
+            {
+              "id": "basic-math-7",
+              "number": 7,
+              "name": "一元函数微分学的应用(三) — 物理应用",
+              "startPage": 48,
+              "endPage": 48,
+              "questions": []
+            },
+            {
+              "id": "basic-math-8",
+              "number": 8,
+              "name": "一元函数积分学的概念与性质",
+              "startPage": 49,
+              "endPage": 58,
+              "questions": []
+            },
+            {
+              "id": "basic-math-9",
+              "number": 9,
+              "name": "一元函数积分学的计算",
+              "startPage": 59,
+              "endPage": 74,
+              "questions": []
+            },
+            {
+              "id": "basic-math-10",
+              "number": 10,
+              "name": "一元函数积分学的应用(一) — 几何应用",
+              "startPage": 75,
+              "endPage": 80,
+              "questions": []
+            },
+            {
+              "id": "basic-math-11",
+              "number": 11,
+              "name": "一元函数积分学的应用(二) — 积分等式与积分不等式",
+              "startPage": 81,
+              "endPage": 89,
+              "questions": []
+            },
+            {
+              "id": "basic-math-12",
+              "number": 12,
+              "name": "一元函数积分学的应用(三) — 物理应用",
+              "startPage": 86,
+              "endPage": 88,
+              "questions": []
+            },
+            {
+              "id": "basic-math-13",
+              "number": 13,
+              "name": "多元函数微分学",
+              "startPage": 89,
+              "endPage": 96,
+              "questions": []
+            },
+            {
+              "id": "basic-math-14",
+              "number": 14,
+              "name": "二重积分",
+              "startPage": 97,
+              "endPage": 104,
+              "questions": []
+            },
+            {
+              "id": "basic-math-15",
+              "number": 15,
+              "name": "微分方程",
+              "startPage": 105,
+              "endPage": 110,
+              "questions": []
+            },
+            {
+              "id": "basic-math-16",
+              "number": 16,
+              "name": "无穷级数",
+              "startPage": 111,
+              "endPage": 117,
+              "questions": []
+            },
+            {
+              "id": "basic-math-17",
+              "number": 17,
+              "name": "多元函数积分学的预备知识",
+              "startPage": 118,
+              "endPage": 121,
+              "questions": []
+            },
+            {
+              "id": "basic-math-18",
+              "number": 18,
+              "name": "多元函数积分学",
+              "startPage": 122,
+              "endPage": 127,
+              "questions": []
+            }
+          ]
+        },
+        {
+          "id": "basic-linear",
+          "name": "线性代数",
+          "chapters": [
+            {
+              "id": "basic-linear-1",
+              "number": 1,
+              "name": "行列式",
+              "startPage": 128,
+              "endPage": 132,
+              "questions": []
+            },
+            {
+              "id": "basic-linear-2",
+              "number": 2,
+              "name": "矩阵",
+              "startPage": 133,
+              "endPage": 137,
+              "questions": []
+            },
+            {
+              "id": "basic-linear-3",
+              "number": 3,
+              "name": "向量组",
+              "startPage": 138,
+              "endPage": 142,
+              "questions": []
+            },
+            {
+              "id": "basic-linear-4",
+              "number": 4,
+              "name": "线性方程组",
+              "startPage": 143,
+              "endPage": 149,
+              "questions": []
+            },
+            {
+              "id": "basic-linear-5",
+              "number": 5,
+              "name": "特征值与特征向量",
+              "startPage": 150,
+              "endPage": 161,
+              "questions": []
+            },
+            {
+              "id": "basic-linear-6",
+              "number": 6,
+              "name": "二次型",
+              "startPage": 162,
+              "endPage": 178,
+              "questions": []
+            }
+          ]
+        },
+        {
+          "id": "basic-prob",
+          "name": "概率统计",
+          "chapters": [
+            {
+              "id": "basic-prob-1",
+              "number": 1,
+              "name": "随机事件与概率",
+              "startPage": 179,
+              "endPage": 182,
+              "questions": []
+            },
+            {
+              "id": "basic-prob-2",
+              "number": 2,
+              "name": "一维随机变量及其分布",
+              "startPage": 183,
+              "endPage": 185,
+              "questions": []
+            },
+            {
+              "id": "basic-prob-3",
+              "number": 3,
+              "name": "多维随机变量及其分布",
+              "startPage": 186,
+              "endPage": 193,
+              "questions": []
+            },
+            {
+              "id": "basic-prob-4",
+              "number": 4,
+              "name": "随机变量的数字特征",
+              "startPage": 194,
+              "endPage": 202,
+              "questions": []
+            },
+            {
+              "id": "basic-prob-5",
+              "number": 5,
+              "name": "大数定律与中心极限定理",
+              "startPage": 203,
+              "endPage": 205,
+              "questions": []
+            },
+            {
+              "id": "basic-prob-6",
+              "number": 6,
+              "name": "数理统计",
+              "startPage": 206,
+              "endPage": 214,
+              "questions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "强化篇",
+      "subjects": [
+        {
+          "id": "adv-math",
+          "name": "高等数学",
+          "chapters": [
+            {
+              "id": "adv-math-1",
+              "number": 1,
+              "name": "函数极限与连续",
+              "startPage": 217,
+              "endPage": 228,
+              "questions": []
+            },
+            {
+              "id": "adv-math-2",
+              "number": 2,
+              "name": "数列极限",
+              "startPage": 229,
+              "endPage": 232,
+              "questions": []
+            },
+            {
+              "id": "adv-math-3",
+              "number": 3,
+              "name": "一元函数微分学的概念",
+              "startPage": 233,
+              "endPage": 248,
+              "questions": []
+            },
+            {
+              "id": "adv-math-4",
+              "number": 4,
+              "name": "一元函数微分学的计算",
+              "startPage": 241,
+              "endPage": 244,
+              "questions": []
+            },
+            {
+              "id": "adv-math-5",
+              "number": 5,
+              "name": "一元函数微分学的应用(一) — 几何应用",
+              "startPage": 245,
+              "endPage": 270,
+              "questions": []
+            },
+            {
+              "id": "adv-math-6",
+              "number": 6,
+              "name": "一元函数微分学的应用(二) — 中值定理·微分等式与微分不等式",
+              "startPage": 259,
+              "endPage": 266,
+              "questions": []
+            },
+            {
+              "id": "adv-math-7",
+              "number": 7,
+              "name": "一元函数微分学的应用(三) — 物理应用",
+              "startPage": 267,
+              "endPage": 267,
+              "questions": []
+            },
+            {
+              "id": "adv-math-8",
+              "number": 8,
+              "name": "一元函数积分学的概念与性质",
+              "startPage": 268,
+              "endPage": 275,
+              "questions": []
+            },
+            {
+              "id": "adv-math-9",
+              "number": 9,
+              "name": "一元函数积分学的计算",
+              "startPage": 276,
+              "endPage": 284,
+              "questions": []
+            },
+            {
+              "id": "adv-math-10",
+              "number": 10,
+              "name": "一元函数积分学的应用(一) — 几何应用",
+              "startPage": 285,
+              "endPage": 295,
+              "questions": []
+            },
+            {
+              "id": "adv-math-11",
+              "number": 11,
+              "name": "一元函数积分学的应用(二) — 积分等式与积分不等式",
+              "startPage": 296,
+              "endPage": 299,
+              "questions": []
+            },
+            {
+              "id": "adv-math-12",
+              "number": 12,
+              "name": "一元函数积分学的应用(三) — 物理应用",
+              "startPage": 300,
+              "endPage": 301,
+              "questions": []
+            },
+            {
+              "id": "adv-math-13",
+              "number": 13,
+              "name": "多元函数微分学",
+              "startPage": 302,
+              "endPage": 317,
+              "questions": []
+            },
+            {
+              "id": "adv-math-14",
+              "number": 14,
+              "name": "二重积分",
+              "startPage": 318,
+              "endPage": 338,
+              "questions": []
+            },
+            {
+              "id": "adv-math-15",
+              "number": 15,
+              "name": "微分方程",
+              "startPage": 339,
+              "endPage": 353,
+              "questions": []
+            },
+            {
+              "id": "adv-math-16",
+              "number": 16,
+              "name": "无穷级数",
+              "startPage": 354,
+              "endPage": 372,
+              "questions": []
+            },
+            {
+              "id": "adv-math-17",
+              "number": 17,
+              "name": "多元函数积分学的预备知识",
+              "startPage": 373,
+              "endPage": 378,
+              "questions": []
+            },
+            {
+              "id": "adv-math-18",
+              "number": 18,
+              "name": "多元函数积分学",
+              "startPage": 379,
+              "endPage": 394,
+              "questions": []
+            }
+          ]
+        },
+        {
+          "id": "adv-linear",
+          "name": "线性代数",
+          "chapters": [
+            {
+              "id": "adv-linear-1",
+              "number": 1,
+              "name": "行列式",
+              "startPage": 395,
+              "endPage": 399,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-2",
+              "number": 2,
+              "name": "余子式和代数余子式的计算",
+              "startPage": 400,
+              "endPage": 400,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-3",
+              "number": 3,
+              "name": "矩阵运算",
+              "startPage": 401,
+              "endPage": 404,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-4",
+              "number": 4,
+              "name": "矩阵的秩",
+              "startPage": 405,
+              "endPage": 407,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-5",
+              "number": 5,
+              "name": "线性方程组",
+              "startPage": 408,
+              "endPage": 417,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-6",
+              "number": 6,
+              "name": "向量组",
+              "startPage": 418,
+              "endPage": 422,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-7",
+              "number": 7,
+              "name": "特征值与特征向量",
+              "startPage": 423,
+              "endPage": 426,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-8",
+              "number": 8,
+              "name": "相似理论",
+              "startPage": 427,
+              "endPage": 439,
+              "questions": []
+            },
+            {
+              "id": "adv-linear-9",
+              "number": 9,
+              "name": "二次型",
+              "startPage": 440,
+              "endPage": 457,
+              "questions": []
+            }
+          ]
+        },
+        {
+          "id": "adv-prob",
+          "name": "概率统计",
+          "chapters": [
+            {
+              "id": "adv-prob-1",
+              "number": 1,
+              "name": "随机事件和概率",
+              "startPage": 458,
+              "endPage": 460,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-2",
+              "number": 2,
+              "name": "一维随机变量及其分布",
+              "startPage": 461,
+              "endPage": 464,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-3",
+              "number": 3,
+              "name": "一维随机变量函数的分布",
+              "startPage": 465,
+              "endPage": 468,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-4",
+              "number": 4,
+              "name": "多维随机变量及其分布",
+              "startPage": 469,
+              "endPage": 472,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-5",
+              "number": 5,
+              "name": "多维随机变量函数的分布",
+              "startPage": 473,
+              "endPage": 481,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-6",
+              "number": 6,
+              "name": "数字特征",
+              "startPage": 482,
+              "endPage": 493,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-7",
+              "number": 7,
+              "name": "大数定律与中心极限定理",
+              "startPage": 494,
+              "endPage": 495,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-8",
+              "number": 8,
+              "name": "统计量及其分布",
+              "startPage": 496,
+              "endPage": 500,
+              "questions": []
+            },
+            {
+              "id": "adv-prob-9",
+              "number": 9,
+              "name": "参数估计与假设检验",
+              "startPage": 501,
+              "endPage": 520,
+              "questions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comprehensive",
+      "name": "综合篇",
+      "exams": [
+        {
+          "id": "exam-1",
+          "name": "测试卷一",
+          "startPage": 523,
+          "endPage": 532
+        },
+        {
+          "id": "exam-2",
+          "name": "测试卷二",
+          "startPage": 533,
+          "endPage": 543
+        },
+        {
+          "id": "exam-3",
+          "name": "测试卷三",
+          "startPage": 544,
+          "endPage": 557
+        },
+        {
+          "id": "exam-4",
+          "name": "测试卷四",
+          "startPage": 558,
+          "endPage": 568
+        }
+      ]
+    }
+  ]
+}
